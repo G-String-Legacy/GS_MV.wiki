@@ -1,2 +1,2 @@
-##Welcome to the GS_LV wiki!##
+## Welcome to the G_String wiki! ##
 
