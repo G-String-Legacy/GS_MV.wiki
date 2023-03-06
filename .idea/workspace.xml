@@ -4,7 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f7152a68-ce04-4139-aa77-cf47baf0edf6" name="Changes" comment="" />
+    <list default="true" id="f7152a68-ce04-4139-aa77-cf47baf0edf6" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/img/ANOVA_Table.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/AnaBird.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/Configurations.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/ControlInput.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/D_Study.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/Design.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/FrenchSuites.jpeg" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/SynBird.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/VCOR.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/Variances.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/WatchThis.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/block.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/button.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/choice.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/effects.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/factors.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/img/map.png" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,15 +39,16 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/home/ralph/IDEA_Projects/GS_LV.wiki&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "/home/ralph/IDEA_Projects/GS_LV.wiki/img"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/img" />
       <recent name="$PROJECT_DIR$" />
     </key>
   </component>
