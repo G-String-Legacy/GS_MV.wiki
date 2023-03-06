@@ -1,2 +1,11 @@
 ## Welcome to the G_String wiki! ##
+G_String is just a tool. A software tool that helps researchers, who measure human performance, to validate their results. In contrast to other, more general
+ such programs, G_String is easier to use; yet it provides the same [Generalizability Coefficients](https://www.sciencedirect.com/science/article/abs/pii/S0169716106260048).
+The G_String repository employs Open Source strategy to serve five purposes:
+- to give G_String users free and easy access to the current version of the program compatible with the most common desktop operating systems;
+- to assist software specialists in easily maintaining or extending the software according to users needs, and the current state of the software industry;
+- to help potential users to better understand the theory underlying G_String, and how to operate it;
+- to provide a central platform for users and experts to exchange ideas and clarify questions;
+- to facilitate the survival of G_String in an ever evolving software eco-system.
+
 
