@@ -1,1 +1,1 @@
-[Download Manual](manual.pdf)
+[Download Manual](manual.pdf) (updated version to follow)
