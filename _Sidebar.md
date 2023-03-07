@@ -5,5 +5,5 @@
   * ### [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src) ###
   * ### [javadoc](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Papa-26/GS_LV/papaMaster/doc/org.gsusers.gsmv/module-summary.html) ###
 - ## [G_String Manual](manual.pdf) ##
-[Block Diagram](https://github.com/Papa-26/GS_LV/wiki/blockDiagram.md)
+[Block Diagram](blockDiagram.md)
 
