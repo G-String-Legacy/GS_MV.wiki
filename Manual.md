@@ -1,1 +1,1 @@
-![Manual](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Papa-26/GS_LV/papaMaster/doc/org.gsusers.gsmv/org/gsusers/gsmv/model/SampleSizeTree.html#class)
+[Manual](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Papa-26/GS_LV/papaMaster/doc/org.gsusers.gsmv/org/gsusers/gsmv/model/SampleSizeTree.html#class)
