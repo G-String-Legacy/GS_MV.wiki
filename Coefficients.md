@@ -1,4 +1,3 @@
-[Return](professionals.md)
 ## Calculating Coefficients ##
 #### Continuing with the previous example: ####
 <table><tr><td width = "40%"><img src="img/VCOR.png"></td><td>
@@ -44,7 +43,4 @@ $$ -->
 $$ --> 
 <div align="center"><img style="background: white;" src="svg/WwGt6gruxi.svg"></div>
 <br> </b><a href="../workbench/GS_L/src/model/Nest.java#L566">(code)</a>
-
  </td></tr></table>
- 
-[Next](D_Study.md)
