@@ -1,4 +1,4 @@
-**Wiki
+**Wiki**
 * [Home](https://github.com/Papa-26/GS_LV/wiki)
 
 **[Download G_String_M](https://github.com/Papa-26/GS_LV/wiki/Download-G_String_M)**
