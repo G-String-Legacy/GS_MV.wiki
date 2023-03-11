@@ -6,7 +6,7 @@
 **[Download G_String Manual](https://github.com/Papa-26/GS_LV/wiki/Manual)**
   
 **For G_String_M users**
-* [Using G_String_M]()
+* [Using G_String_M](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
 * [Understanding Generalization Analysis]()
 * [Videos and Practice]()
 * [When something doesn't seem to work]()
