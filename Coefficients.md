@@ -42,5 +42,5 @@ $$ -->
 \Phi = \frac{\sigma^2(\tau)}{\sigma^2(\tau)+ \sigma^2(\Delta)}
 $$ --> 
 <div align="center"><img style="background: white;" src="svg/WwGt6gruxi.svg"></div>
-<br> </b><a [https://render.githubusercontent.com/render/math?math=e^{i \pi} = -1](https://render.githubusercontent.com/render/math?math=e^{i%20\pi}%20=%20-1)(code)</a>
+<br> </b><a href="../workbench/GS_L/src/model/Nest.java#L566">(code)</a>
  </td></tr></table>
