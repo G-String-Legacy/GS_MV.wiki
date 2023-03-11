@@ -3,14 +3,14 @@
 This line of pages is intended for for people who want to understand how G_String works, both professionals, called in to deal with specific program issues, be they to fix a bug, to improve functionality, or to add new features to G_String. or serious G_String users.  
 ### Orientation ###
 #### [What is G_String?](What_is_G_String.md)
-#### [General Remarks](general.md)
+#### [General Remarks](../BloDia_general.md)
 #### [What resources are in this Repository](resources_prof.md)
 #### [Terminology](Terminology.md)
 ### Housekeeping  ###
 #### [Preferences](Preferences.md)
 #### [Special Directories](Directories.md)
 ### The Structure of G_String ###
-#### [Block Diagram](Block_Diagram.md)
+#### [Block Diagram](../BloDia_Root.md)
 #### [Components](Structure.md)
 ### Specific Algorithms ###
 #### [Bird's Eye View of Analysis](AnaBird.md)

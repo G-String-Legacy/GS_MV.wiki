@@ -15,5 +15,5 @@
 **For IT Professionals**
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
 * [JavaDoc](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
-* [Block Diagram](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [[Block Diagram|BloDia_Root.md]]
 * [Program Logic](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)

@@ -1,7 +1,7 @@
-[Return](Block_Diagram.md)
+[Return](BloDia_Root.md)
 ## utilities ##
 
-[Block Diagram of G_String](img/block.png)
+[Block Diagram of G_String](vault/img/block.png)
 
 Package ['utilities'](../../../tree/main/workbench/GS_L/src/utilities) contains a collection of ten smaller objects that provide specific functions to various other parts of G_String.
 

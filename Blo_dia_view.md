@@ -1,6 +1,6 @@
-[Return](Block_Diagram.md)
+[Return](BloDia_Root.md)
 ## view ##
-[Block Diagram of G_String](img/block.png)
+[Block Diagram of G_String](vault/img/block.png)
 
 The package ['view'](../../../tree/main/workbench/GS_L/src/view) handles the graphical user interface. The file ['rootLayout.fxml'](../../../blob/main/workbench/GS_L/src/view/RootLayout.fxml) defines the display screen of GS, and['rootLayoutController.java'](../../../blob/main/workbench/GS_L/src/view/RootLayoutController.java') defines its behaviour. the method 'initialize' (line # 86) sets the links for various menu responses to appropriate methods. Those methods with the prefix 'myMain.' are situated in object 'Main' (application). Those without a prefix are within rootLayoutController.
 

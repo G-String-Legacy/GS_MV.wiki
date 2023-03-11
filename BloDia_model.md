@@ -1,6 +1,6 @@
-[Return](Block_Diagram.md)
+[Return](BloDia_Root.md)
 ## model ##
-[Block Diagram of G_String](img/block.png)  
+[Block Diagram of G_String](vault/img/block.png)  
 
 The package 'model' contains the three central components of a design: the ['Facet.java'](../../../blob/main/workbench/GS_L/src/model/Facet.java), the ['Nest.java'](../../../blob/main/workbench/GS_L/src/model/Nest.java), and the ['SampleSizeTree.java'](../../../blob/main/workbench/GS_L/src/model/SampleSizeTree.java). 
 

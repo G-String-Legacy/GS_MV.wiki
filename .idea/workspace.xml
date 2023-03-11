@@ -6,6 +6,15 @@
   <component name="ChangeListManager">
     <list default="true" id="f7152a68-ce04-4139-aa77-cf47baf0edf6" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" afterPath="$PROJECT_DIR$/_Sidebar.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/Block_Diagram.md" beforeDir="false" afterPath="$PROJECT_DIR$/BloDia_Root.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/application.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/application.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/model.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/model.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/professionals.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/professionals.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/resources.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/resources.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/steps.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/steps.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/utilities.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/utilities.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/vault/view.md" beforeDir="false" afterPath="$PROJECT_DIR$/vault/view.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,6 +46,7 @@
       <recent name="$PROJECT_DIR$" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
       <recent name="$PROJECT_DIR$/vault" />
     </key>
   </component>
