@@ -2,11 +2,10 @@
 ![Block Diagram](https://github.com/Papa-26/GS_LV/wiki/vault/img/block.png)
 
 
-### [[General Remarks|BloDia_general.md]]
-### [[application][BloDia_application.md]]
-### [[model|BloDia_model.md]]
-### [[resources|BloDia_resources.md]]
-### [[steps|BloDia_steps.md]]
-### [[utilities|BloDia_utilities.md]]
-### [[view|BloDia_view.md]]
+### [General Remarks](https://github.com/Papa-26/GS_LV/wiki/BloDia_general.md)
+### [model](https://github.com/Papa-26/GS_LV/wiki/BloDia_model.md)
+### [resources](https://github.com/Papa-26/GS_LV/wiki/BloDia_resources.md)
+### [steps](https://github.com/Papa-26/GS_LV/wiki/BloDia_steps.md)
+### [utilities](https://github.com/Papa-26/GS_LV/wiki/BloDia_utilities.md)
+### [view](https://github.com/Papa-26/GS_LV/wiki/BloDia_view.md)
 
