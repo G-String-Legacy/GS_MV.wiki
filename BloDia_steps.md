@@ -1,6 +1,6 @@
 [Return](BloDia_Root.md)
 ## steps ##
-[Block Diagram of G_String](vault/img/block.png)  
+[Block Diagram of G_String](img/block.png)  
 
 The package 'steps' contains the three major work horses of GS_L: 
 ['AnaGroups.java'](../../../blob/main/workbench/GS_L/src/steps/AnaGroups.java), 
