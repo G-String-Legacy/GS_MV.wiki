@@ -1,1 +1,0 @@
-[The latest version](https://github.com/Papa-26/GS_LV/releases)
