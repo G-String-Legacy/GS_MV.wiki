@@ -1,3 +1,5 @@
+[return](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
+
 G_String_M has been built with Gradle 7.6 using openjdk 17.0.6, and openFX 17.0.2 on IntelliJ IDEA 2022.3.1 CE. Its Github repository is at https://github.com/Papa-26/GS_LV. The build.gradle file allows for easy upgrading, and installer package generation.
 
 The author has acquired his programming skills informally over more than 60 years in academic and clinical pursuits. As a consequence, the programming style, while attempting to keep to general rules, lacks the discipline observed by professional programmers.
