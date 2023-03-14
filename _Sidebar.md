@@ -15,6 +15,6 @@
   
 **For IT Professionals**
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
-* [JavaDoc](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [JavaDoc](https://github.com/Papa-26/GS_LV/blob/papaMaster/doc/org.gsusers.gsmv/module-summary.html)
 * [Block Diagram](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
 * [Program Logic](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
