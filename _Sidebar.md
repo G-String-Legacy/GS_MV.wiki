@@ -3,7 +3,7 @@
 
 **[Download G_String_M](https://github.com/Papa-26/GS_LV/releases)**
   
-**[Download G_String Manual](https://github.com/Papa-26/GS_LV/blob/papaMaster/Support/Manual.pdf)**
+**[Download G_String Manual (old)](https://github.com/Papa-26/GS_LV/blob/papaMaster/Support/Manual.pdf)**
   
 **For G_String_M users**
 * [Using G_String_M](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
