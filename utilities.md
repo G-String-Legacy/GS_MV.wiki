@@ -18,7 +18,11 @@ Package (GS_LV/src/main/java/org/gsusers/gsmv/utilities) contains a collection o
 
 **['Lehmer.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/Lehmer.java)** is a small routine that signs synthetic data sets, so they can be distinguished from genuine experimental data. It is used in <a href="../workbench/GS_L/src/steps/SynthGroups.java#L1205">'SynthGroups.java'</a>.
 
+**['Normal.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/Normal.java)** is a small routine that generates an array of Double numbers, distributed normally with a given mean and standard deviation. Such arrays are needed to generate a synthetic data set.
+
 **['SampleSizeView.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/SampleSizeView.java)** is a specialized text field for entering sample size values.
+
+**['TextStack.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/TextStack.java)** a simple markup text rendering engine for help screens.
 
 **['VarianceComponent.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/VarianceComponent.java)** uses Brennan's rules when calculating , &sigma;<sup>2</sup>(&tau;), &sigma;<sup>2</sup>(&delta;), and &sigma;<sup>2</sup>(&Delta;) .
 
