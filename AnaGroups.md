@@ -7,7 +7,7 @@
 		</TD>
 		<TD>
 			This Bird's eye view is important for IT professionals, in order to
-			understand the code of [AnaGroups.java](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java).<BR/><BR/>
+			understand the code of <a href="https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java">Anagroups.java</a>.<BR/><BR/>
 			The first part of the step-by-Step workflow is straightforward.
 			It eventually leads to GS creating two files, a control file '~control.txt',
 			and a data file '~data.txt', both of which are placed into the working directory,
