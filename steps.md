@@ -1,6 +1,6 @@
-[Return](Block_Diagram.md)
+[Return](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
 
-[Block Diagram of G_String](img/block.png)  
+[Block Diagram](https://github.com/Papa-26/GS_LV/wiki/img/block.png)  
 
 The package 'steps' (GS_LV/src/main/java/org/gsusers/gsmv/steps) contains the three major work horses of GS_L: 
 ['AnaGroups.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java), 
