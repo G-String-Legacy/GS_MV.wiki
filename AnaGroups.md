@@ -1,5 +1,5 @@
 [Return](professionals.md)
-## Analysis, the Bird's Eye View ##
+# the Bird's Eye View
 <TABLE>
 	<TR>
 		<TD width = "50%">
@@ -7,7 +7,7 @@
 		</TD>
 		<TD width = "50%">
 			This Bird's eye view is important for IT professionals, in order to
-			understand the code of <a href="https://github.com/G-String-Legacy/G_String/blob/main/workbench/GS_L/src/steps/AnaGroups.java">'AnaGroups.java'</a>.<BR/><BR/>
+			understand the code of [AnaGroups.java](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java).<BR/><BR/>
 			The first part of the step-by-Step workflow is straightforward.
 			It eventually leads to GS creating two files, a control file '~control.txt',
 			and a data file '~data.txt', both of which are placed into the working directory,
