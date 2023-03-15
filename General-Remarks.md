@@ -8,6 +8,6 @@ The programming philosophy has been shaped by studying Kernighan & Plauger's 'So
 
 Generally, variables have prefixes indicating their type. Most indices either start with the letter 'i', or are called i, j, k, l, m, or n. The prefix 'iar' indicates an 'Integer Array', 'dar' a 'Double Array', and 'car' a 'Character Array'. The prefix 'ial' indicates an 'Integer Array List' used while accumulating an array with yet unknown size. On completion, such array lists are usually converted to fixed arrays.
 
-The code is extensively commented. Additionally, complex algorithms are explained further in the 'Program Logic' section.
+The code is extensively commented. Additionally, complex algorithms are explained further in the accordingly named 'Algorithms' section.
 
 Finally, I have to thank [Marco Jacob](https://code.makery.ch/library/javafx-tutorial/) , a superb Swiss teacher of design and programming. I owe him the efficient, basic structure of an archetypal, user-friendly, JavaFX based GUI. Furthermore, I am very grateful to [Tom Gregory](https://www.youtube.com/watch?v=So0j4RnoKkU&t=583s). Without his outstanding 'Gradle Hero' online course I would never have been able to design the Gradle build tool, essential for creating GS_M.
