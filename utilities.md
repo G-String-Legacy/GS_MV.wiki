@@ -18,7 +18,7 @@ Package utilities (_GS_LV/src/main/java/org/gsusers/gsmv/utilities_) contains a 
 
 **['Lehmer.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/Lehmer.java)** is a small routine that signs synthetic data sets, so they can be distinguished from genuine experimental data. It is used in <a href="../workbench/GS_L/src/steps/SynthGroups.java#L1205">'SynthGroups.java'</a>.
 
-**['Normal.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/Normal.java)** is a small routine that generates an array of Double numbers, distributed normally with a given mean and standard deviation. Such arrays are needed to generate a synthetic data set.
+**['Normal.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/Normal.java)** is a small routine that generates an array of Double numbers, distributed normally with a given mean and standard deviation. Such arrays are needed to generate a synthetic data set in <a href = "https://github.com/Papa-26/GS_LV/blob/7a10801e1329bee926e5b948207c40aa5a22eef4/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java#L1409">SynthGroups</a>.
 
 **['SampleSizeView.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/SampleSizeView.java)** is a specialized text field for entering sample size values.
 
