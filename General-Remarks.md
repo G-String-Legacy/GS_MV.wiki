@@ -10,4 +10,4 @@ Generally, variables have prefixes indicating their type. Most indices either st
 
 The code is extensively commented. Additionally, complex algorithms are explained further in the 'Program Logic' section.
 
-Finally, I have to thank [Marco Jacob](https://code.makery.ch/library/javafx-tutorial/) , a superb Swiss teacher of design and programming. I owe him the efficient, basic structure of an archetypal, user-friendly, JavaFX based GUI. Furthermore, I am very grateful to [Tom Gregory](https://www.youtube.com/watch?v=So0j4RnoKkU&t=583s). Without his outstanding 'Gradle Hero' online course I would never have been able to design the Gradle build tool, necessary to create GS_M.
+Finally, I have to thank [Marco Jacob](https://code.makery.ch/library/javafx-tutorial/) , a superb Swiss teacher of design and programming. I owe him the efficient, basic structure of an archetypal, user-friendly, JavaFX based GUI. Furthermore, I am very grateful to [Tom Gregory](https://www.youtube.com/watch?v=So0j4RnoKkU&t=583s). Without his outstanding 'Gradle Hero' online course I would never have been able to design the Gradle build tool, essential for creating GS_M.
