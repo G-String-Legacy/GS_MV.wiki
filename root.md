@@ -1,4 +1,4 @@
-[Return](Block_Diagram.md)
+[Return](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
 
 The root package contains the  source code for [GS_Application.java](), and [GS_Controller.java](), as well further packages [model](), [steps](). and [utilities](). As shown in the [Block Diagram](img/block.png), 'Main' is the central hub between the graphical user interface, and the workers AnaGroups (Analysis), SynthGroups (Synthesis), and gSetup (Setup).
 
