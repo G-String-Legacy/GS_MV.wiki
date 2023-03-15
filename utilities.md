@@ -2,7 +2,7 @@
 
 [Block Diagram](img/block.png)
 
-Package (_GS_LV/src/main/java/org/gsusers/gsmv/utilities_) contains a collection of ten smaller objects that provide specific functions to various other parts of G_String.
+Package utilities (GS_LV/src/main/java/org/gsusers/gsmv/utilities_) contains a collection of ten smaller objects that provide specific functions to various other parts of G_String.
 
 **['About.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/About.java)** is a short function to display  'AboutXX.txt' files.
 
