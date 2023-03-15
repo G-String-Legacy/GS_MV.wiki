@@ -2,10 +2,10 @@
 
 <TABLE>
 	<TR>
-		<TD width = "40%">
+		<TD width = "50%">
 			<img src = "img/AnaBird.png" style="width:700px;height:1100px;">
 		</TD>
-		<TD width = "60%">
+		<TD width = "50%">
 			This Bird's eye view is important for IT professionals, in order to
 			understand the code of <a href="https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java">Anagroups.java</a>.<BR/><BR/>
 			The first part of the step-by-Step workflow is straightforward.
