@@ -6,9 +6,9 @@ Package utilities (_GS_LV/src/main/java/org/gsusers/gsmv/utilities_) contains a 
 
 **['About.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/About.java)** is a short function to display  'AboutXX.txt' files.
 
-**['CompConstrct.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/CombConstrct.java)** constructs the various facet combinations for each of the configurations that has a separate variance component. It is used in <a href="https://github.com/Papa-26/GS_LV/blob/7a10801e1329bee926e5b948207c40aa5a22eef4/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java#L330">'SynthGroups.java'</a>.
+**['CompConstrct.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/CombConstrct.java)** constructs the various facet combinations for each of the configurations that has a separate variance component. It is used in <a href="https://github.com/Papa-26/GS_LV/blob/7a10801e1329bee926e5b948207c40aa5a22eef4/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java#L1047">'SynthGroups.java'</a>.
 
-**['constructSimulation,java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/ConstructSimulation.java)** assembles the synthetic data file from the random configuration components. It is used in <a href = "../workbench/GS_L/src/steps/SynthGroups.java#L167">'SynthGroups.java']</a>.
+**['constructSimulation,java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/ConstructSimulation.java)** assembles the synthetic data file from the random configuration components. It is used in <a href = "https://github.com/Papa-26/GS_LV/blob/7a10801e1329bee926e5b948207c40aa5a22eef4/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java#L330">'SynthGroups.java']</a>.
 
 **['FacetModView.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/utilities/FacetModView.java)** provides the JavaFX snippet allowing to change the facet levels for D-Studies in  <a href="../workbench/GS_L/src/steps/AnaGroups.java#L1177">'AnaGroups.java'</a>.
 
