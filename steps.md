@@ -1,7 +1,8 @@
 [Return](Block_Diagram.md)
+
 [Block Diagram of G_String](img/block.png)  
 
-The package 'steps' contains the three major work horses of GS_L: 
+The package 'steps' (GS_LV/src/main/java/org/gsusers/gsmv/steps) contains the three major work horses of GS_L: 
 ['AnaGroups.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java), 
 ['SynthGroups.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java), and ['gSetup.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/GSetup.java).
 
