@@ -6,6 +6,6 @@ The package 'steps' (GS_LV/src/main/java/org/gsusers/gsmv/steps) contains the th
 ['AnaGroups.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/AnaGroups.java), 
 ['SynthGroups.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/SynthGroups.java), and ['gSetup.java'](https://github.com/Papa-26/GS_LV/blob/papaMaster/src/main/java/org/gsusers/gsmv/steps/GSetup.java).
 
-['AnaGroups'](AnaBird.md) and ['SynthGroups'](SynBird.md) share an identical overall structure. They are based on one big 'switch case: iStep' ladder (<a href="../workbench/GS_L/src/steps/AnaGroups.java#L147">code</a>). The first serves analysis, the second generates synthetic data files. Both use the same graphical input strategy for collecting the design information.
+['AnaGroups'](AnaBird) and ['SynthGroups'](SynBird.md) share an identical overall structure. They are based on one big 'switch case: iStep' ladder (<a href="../workbench/GS_L/src/steps/AnaGroups.java#L147">code</a>). The first serves analysis, the second generates synthetic data files. Both use the same graphical input strategy for collecting the design information.
 
 On the other hand, 'gSetup' is a little runt, mainly used for the init setup.
