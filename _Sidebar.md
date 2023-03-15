@@ -17,4 +17,4 @@
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
 * [JavaDoc](https://htmlpreview.github.io/?https://github.com/Papa-26/GS_LV/blob/papaMaster/doc/org.gsusers.gsmv/module-summary.html)
 * [Block Diagram](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
-* [Program Logic](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [Algorithms](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
