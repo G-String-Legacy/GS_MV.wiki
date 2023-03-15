@@ -3,7 +3,7 @@
 <TABLE>
 	<TR>
 		<TD width = "60%">
-			<img src = "img/AnaBird.png" style="width:500px;height:800px;">
+			<img src = "img/AnaBird.png" style="width:700px;height:1100px;">
 		</TD>
 		<TD width = "40%">
 			This Bird's eye view is important for IT professionals, in order to
