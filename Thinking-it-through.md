@@ -1,1 +1,3 @@
-rgG
+Before jumping into G_String, it is worth while to organize one's thoughts:
+1. What is the type of the data, I will feed to G_String? Is it binary (yes/no etc), categorical, integer, or decimal?
+> If the data are categorical, integer or decimal, they all have to measure an identical property (e.g. 'competence')?
