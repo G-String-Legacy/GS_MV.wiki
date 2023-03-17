@@ -1,3 +1,3 @@
 **[Return](Home)**
 
-##<a href="">Thinking it through</a>##
+## <a href="">Thinking it through</a>
