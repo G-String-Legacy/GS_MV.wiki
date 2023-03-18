@@ -9,7 +9,7 @@
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
 * [Understanding Generalization Analysis](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
-* [Videos and Practice](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [Practice Examples and Videos](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
 * [When something doesn't seem to work](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
 * [How to join the User Group](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
   
