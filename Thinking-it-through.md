@@ -5,3 +5,7 @@ Before jumping into G_String, it is worth while to organize one's thoughts:
  >> If the data are categorical, integer or decimal, they all have to measure the identical dimension and range (e.g. 'height' or competence')? 
 3. This yard stick is applied to the performance quality on a specific task performed by the facet of differentiation, i.e. the object of interest.
  >> In the generalizability jargon, this task is part of the **Facets of Generalization**.
+4. Besides the actual task itself, other conditions can affect the assessed performance quality as well, such as the conditions, under which the assessment took place, specific aspects of the task challenge, or the person who rated the performance score.
+>> Such conditions are treated as additional **Facets of Generalization**.
+5. Often the objects of measurement exhibit relevant classifiable properties, such as age, gender, school etc.
+>> These classes are treated as additional **Facetsof Generalization**.
