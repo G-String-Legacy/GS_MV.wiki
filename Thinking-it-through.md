@@ -8,4 +8,4 @@ Before jumping into G_String, it is worth while to organize one's thoughts:
 4. Besides the actual task itself, other conditions can affect the assessed performance quality as well, such as the conditions, under which the assessment took place, specific aspects of the task challenge, or the person who rated the performance score.
 >> Such conditions are treated as additional **Facets of Generalization**.
 5. Often the objects of measurement exhibit relevant classifiable properties, such as age, gender, school etc.
->> These classes are treated as additional **Facetsof Generalization**.
+>> In generalizability jargon, such properties are referred to as **Facets of Stratification**. A special case arises, when facets of generalization are nested within facets of stratification: in this case, the final scores are no longer absolute, but relative within each strata of the facets of stratification.
