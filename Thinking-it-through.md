@@ -2,7 +2,7 @@ Before jumping into G_String, it is worth while to organize one's thoughts:
 1. What, or who is the object of measurement?
  >> It is usually a person, a thing or organization being assessed for her or its quality. In generalizability jargon, this is referred to as the **Facet of Differentiation**.
 2. What attribute or quality of the facet of differentiation is to be evaluated?
->> The can be obvious, such as height, weight, age, or more abstract, such as intelligence, skill, or knowledge.
+>> This can be obvious, such as height, weight, age, or more abstract, such as intelligence, skill, or knowledge.
 3. What is the yard stick for this assessment, namely type of the measured data, to feed to G_String? Is it binary (yes/no etc), [ordinal](https://en.wikipedia.org/wiki/Ordinal_data), integer, or decimal?
  >> If the data are ordinal, integer or decimal, they all have to measure one identical dimension and range (e.g. 'height', 'competence', etc, and some kind of median value must be meaningful). 
 4. This yard stick is applied to the performance quality on specific, exemplary tasks performed by the facet of differentiation, i.e. the object of interest.
