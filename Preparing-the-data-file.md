@@ -1,1 +1,3 @@
 **<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using G_String_M">Return</a>**
+* The data file lists alls the ratings of the the the candidates' responses in a highly structured form, facilitating unequivocal data entry.
+* The data format is that of a table containing only data, that is optional leading index columns, followed by score columns, all of the same data type and range. The table should be free of title and/or header lines
