@@ -1,6 +1,7 @@
 **<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using G_String_M">Return</a>**
-* The data file lists alls the ratings of the the candidates' responses in a highly structured form, ensuring unequivocal data entry.
+* The ASCII-format data file lists alls the ratings of the the candidates' responses in a highly structured form, ensuring unequivocal data entry.
 * The data format is that of a table containing only data, consisting of optional leading index columns, followed by score columns, all of the same data type and similar range. The table should be free of title and/or header rows.
 * Most of the time index columns are ignored, except in the case of so called 'replication studies'. Replication studies are useful, when the sample size of the first facet of generalization differs from candidate to candidate, such as teachers being evaluated by students, or other convenience samples.
 * The index columns specify the row; the order of scores within a row is determined by the residual, unlisted indices.
 * If all facets are crossed, i.e. there is no nesting of facets, all rows must be of equal lengths.
+* Row items must be separated by either commas (csv) or tabs (tsv). Spreadsheets usually allow this kind of formatting
