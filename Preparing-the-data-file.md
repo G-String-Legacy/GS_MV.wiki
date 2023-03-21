@@ -1,3 +1,4 @@
 **<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using G_String_M">Return</a>**
-* The data file lists alls the ratings of the the the candidates' responses in a highly structured form, facilitating unequivocal data entry.
-* The data format is that of a table containing only data, that is optional leading index columns, followed by score columns, all of the same data type and range. The table should be free of title and/or header lines
+* The data file lists alls the ratings of the the candidates' responses in a highly structured form, facilitating unequivocal data entry.
+* The data format is that of a table containing only dataconsisting of optional leading index columns, followed by score columns, all of the same data type and range. The table should be free of title and/or header rows.
+* Most of the time index columns are ignored, except in the case of so called 'replication studies'. Replication studies are useful, when the sample size of the first facet of generalization differs from candidate to candidate, such as teachers being evaluated by students, or other convenience samples.
