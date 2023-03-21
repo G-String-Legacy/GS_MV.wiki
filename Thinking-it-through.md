@@ -1,3 +1,5 @@
+**<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using G_String_M">Return</a>**
+
 Before jumping into G_String, it is worth while to organize one's thoughts:
 1. What, or who is the object of measurement?
  >> It is usually a person, a thing or organization being assessed for her or its quality. In generalizability jargon, this is referred to as the **Facet of Differentiation**.
