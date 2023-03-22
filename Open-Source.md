@@ -6,7 +6,7 @@ The [Open Source Guide](https://opensource.guide/starting-a-project/) defines **
 
 **Open Source**, actually, has become a social movement with its own mythology, or rather [real life stories](https://www.opensourcestories.org/).
 
-The above mentioned guide also suggests that any true blooded open source project starts with a definition of its **goal**. So let me, [Ralph Bloch](https://papaworx.com), get this out of the way:
+The above mentioned guide also suggests that any true blooded open source project start with a definition of its **goal**. So let me, [Ralph Bloch](https://papaworx.com), get this out of the way:
 
 For the past ten year I have designed, coded, debugged, maintained, upgraded, and supported the **G_String** series of Generalizability Analysis programs as a retirement project for free. But the moment is rapidly approaching, where I no longer will be able to do so.
 
