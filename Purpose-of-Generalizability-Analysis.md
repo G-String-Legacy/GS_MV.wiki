@@ -1,6 +1,6 @@
 **<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using%20G_String_M">Return</a>**
 
-* In a performance test, subject hav to perform a number of tasks.
+* In a performance test, subjects have to perform a number of tasks.
 * The performance is rated against established standards.
 * Generalizability Analysis provides answers to three questions:
 > 1. Would the ranking of test subjects hold, if a different, but comparable set of tasks were used on the same set of subjects? (G-Study)
