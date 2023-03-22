@@ -8,7 +8,7 @@ The [Open Source Guide](https://opensource.guide/starting-a-project/) defines **
 
 The above mentioned guide also suggests that any true blooded open source project start with a definition of its **goal**. So let me, [Ralph Bloch](https://papaworx.com), get this out of the way:
 
-For the past seventeen years I have designed, coded, debugged, maintained, upgraded, and supported the **G_String** series of Generalizability Analysis programs as a retirement project for free. But the moment is rapidly approaching, where I no longer will be around to do so.
+For the past seventeen years I have designed, coded, debugged, maintained, upgraded, and supported the **G_String** series of Generalizability Analysis programs as a retirement project for free. But the moment is rapidly approaching, when I no longer will be around to do so.
 
 > My **goal**, therefore, is to create an infrastructure enabling the members of the user community of **GS_M**, the most up-to-date version of G_String, to gradually take over the responsibility for, and 'ownership' of the **GS_M Open Source Project**. The project is hosted by **GitHub**.
 
