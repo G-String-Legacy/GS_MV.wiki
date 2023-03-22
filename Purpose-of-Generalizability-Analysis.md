@@ -4,5 +4,5 @@
 * The performance is rated against established standards.
 * Generalizability Analysis provides answers to three questions:
 > 1. Would the ranking of test subjects hold, if a different, but comparable set of tasks were used on the same set of subjects of ? (G-Study)
-> 1. Could the task set be used to rank a different, but similar set of subjects? (G_Study)
-> 1. How would sample sizes of the facets of generalizability have to be changed, to result in a given level of generalizability? (D-Study)
+> 1. Could the task set be used to rank a different, but comparable set of subjects? (G_Study)
+> 1. How to optimize cost efectiveness of a study by changing its design and facet of generalisation sample sizes to achieve a given level of generalizability? (D-Study). D-Stdies are usually based on pilot data.
