@@ -3,8 +3,8 @@
 ## The Story
 Professor Hansen has his "Tort" class of 58 students write a 30 question true/false test at the end of the first semester.
 The test is based on Witt: Torts: Cases, Principles, and Institutions. Each question is case based, and the correct answer is cross-checked against the corresponding text section.
-## The Data File
+## <a href="https://github.com/G-String-Legacy/GS_MV/wiki/HOP/DataMCQ.csv">The Data File</a>
 ## What you can do:
 * Assuming that you have also downloaded the data file, you can start GS_M and enter the appropriate data step-by-step from the story, until step 11, where you get the results.
-* You can download the script, and feed it step-by-step until you get the results.
+* You can download the <a href="https://github.com/G-String-Legacy/GS_MV/wiki/HOP/ctlAnaMCQ.txt">MCQ Analysis script</a>, and feed it step-by-step until you get the results.
 
