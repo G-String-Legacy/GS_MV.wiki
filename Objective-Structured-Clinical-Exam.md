@@ -1,8 +1,7 @@
 <a href="https://github.com/G-String-Legacy/GS_MV/wiki/Hands-on-Examples">**Return**</a>
 
 ## The Story
-Professor Hansen has his "Tort" class of 58 students write a 30 question true/false test at the end of the first semester.
-The test is based on Witt: Torts: Cases, Principles, and Institutions. Each question is case based, and the correct answer is cross-checked against the corresponding text section.
+The Salerno Medical School runs an 'Objective Structured Clinical Exam' at the end of the first clinical year. The OSCE is organized in 10 station circuits run over three days, one circuit each on morning, afternoon and evening. A total of 85 students will take the exam. The stations have been carefully designed and reviewed by a panel of 18 professors. At each station students are rated for competence in 5 areas by 2 independent raters on a 4 point scale.
 ## <a href="https://papaworx.com/HOP/DataMCQ.csv">The Data File download</a>
 ## What you can do:
 * Assuming that you have also downloaded the data file, you can start GS_M and enter the appropriate data step-by-step from the story, until step 11, where you get the results.
