@@ -7,4 +7,6 @@ The test is based on Witt: Torts: Cases, Principles, and Institutions. Each ques
 ## What you can do:
 * Assuming that you have also downloaded the data file, you can start GS_M and enter the appropriate data step-by-step from the story, until step 11, where you get the results.
 * You can download the <a href="https://papaworx.com//HOP/ctlAnaMCQ.doc" download>MCQ Analysis script</a>, and feed it step-by-step until you get the results.
+* You can download the <a href="https://papaworx.com//HOP/ResultsMCQ.doc" download>ResultsMCQ.doc</a> and compare it with your own results.
+* You can repeat the whole analysis, but at the end do a D-Study by trying out what happens, when you change the number of exam questions.
 
