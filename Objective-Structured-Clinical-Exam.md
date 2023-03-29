@@ -1,1 +1,13 @@
 <a href="https://github.com/G-String-Legacy/GS_MV/wiki/Hands-on-Examples">**Return**</a>
+
+## The Story
+Professor Hansen has his "Tort" class of 58 students write a 30 question true/false test at the end of the first semester.
+The test is based on Witt: Torts: Cases, Principles, and Institutions. Each question is case based, and the correct answer is cross-checked against the corresponding text section.
+## <a href="https://papaworx.com/HOP/DataMCQ.csv">The Data File download</a>
+## What you can do:
+* Assuming that you have also downloaded the data file, you can start GS_M and enter the appropriate data step-by-step from the story, until step 11, where you get the results.
+* You can download the <a href="https://papaworx.com//HOP/ctlAnaMCQ.doc" download>MCQ Analysis script</a>, and feed it step-by-step until you get the results.
+* You can download the <a href="https://papaworx.com//HOP/ResultsMCQ.doc" download>ResultsMCQ.doc</a> and compare it with your own results.
+* You can repeat the whole analysis, but at the end do a D-Study by trying out what happens, when you change the number of exam questions.
+* You can even download the <a href="https://papaworx.com//HOP/ctlSynMCQ.doc" download>MCQ Synthesis script</a>, and experiment with creating your own synthetic data set.
+
