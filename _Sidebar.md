@@ -10,7 +10,7 @@
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
 * [Understanding Generalizability Analysis](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
 * [When something doesn't seem to work](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
-* [How to join the User Group](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [How to join the User Group](https://github.com/G-String-Legacy/GS_MV/wiki/Joining-the-User-Group)
   
 **For IT Professionals**
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
