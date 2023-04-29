@@ -1,4 +1,4 @@
-**<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Using%20G_String_M">Return</a>**
+**<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis">Return</a>**
 
 * In a performance test, subjects have to perform a number of tasks.
 * Their performance is rated against established standards.
