@@ -3,3 +3,8 @@
 'Generalizability Analysis' is a form of ['Analysis of Variance'](https://en.wikipedia.org/wiki/Analysis_of_variance) that can be used to determine the reliability of a task performance test. Its [purpose](https://github.com/G-String-Legacy/GS_MV/wiki/Purpose-of-Generalizability-Analysis) is to provide an estimate for how repeatably the test ranks the performance of test takers under comparable circumstances.
 
 However, it is important to understand the terms ['task'](https://github.com/G-String-Legacy/GS_MV/wiki/task), ['rank'](https://github.com/G-String-Legacy/GS_MV/wiki/rank) and ['comparable circumstances'](https://github.com/G-String-Legacy/GS_MV/wiki/comparable-circumstances).
+
+G_String performs Generalizability Analysis in three stages:
+> 1. It leads the user through the data entry process step-by-step
+> 3. It estimates the variance component associated with each design factor ('Facet').
+> 3. From the variance components it calculates the 'Generalizability Coefficients', and permits 'D-Analysis'.
