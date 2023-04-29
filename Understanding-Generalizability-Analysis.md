@@ -5,6 +5,6 @@
 However, it is important to understand the terms ['task'](https://github.com/G-String-Legacy/GS_MV/wiki/task), ['rank'](https://github.com/G-String-Legacy/GS_MV/wiki/rank) and ['comparable circumstances'](https://github.com/G-String-Legacy/GS_MV/wiki/comparable-circumstances).
 
 G_String performs Generalizability Analysis in three stages:
-> 1. It leads the user through the data entry process step-by-step
+> 1. It leads users through the data entry process step-by-step
 > 3. It estimates the variance component associated with each design factor ('Facet').
 > 3. From the variance components it calculates the 'Generalizability Coefficients', and permits 'D-Analysis'.
