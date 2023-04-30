@@ -10,7 +10,7 @@ Step 2:
 > Provide  a short description of the project including relevant parameters.
  
 Step 3:
-> Specify the subject (e.g. Candidate), a one character label for the subject (e.g. 'c'), and the number of additional design factors ([Facets](https://github.com/G-String-Legacy/GS_MV/wiki/Data-Entry/Facet)).
+> Specify the subject (e.g. Candidate), a one character label for the subject (e.g. 'c'), and the number of additional design factors ([Facets](https://github.com/G-String-Legacy/GS_MV/wiki/Facet)).
 
 
 
