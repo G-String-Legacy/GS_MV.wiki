@@ -31,7 +31,7 @@ Step 9:
 > Choose whether to want to save a script, then scroll down to examine the first part of results.
 
 Step 10:
-> Examine the rest of results; you may perform D Analysis with each further step. Finally save the whole analysis to a text file ('File' > 'Save Results'.
+> Examine the G-Analysis results; then you may perform D-Analyses with each further step. Finally save the whole analysis to a text file ('File' > 'Save Results'.
 
 
 
