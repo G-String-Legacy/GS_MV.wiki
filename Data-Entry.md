@@ -10,9 +10,10 @@ Step 2:
 > Provide  a short description of the project including relevant parameters.
  
 Step 3:
-> Specify the subject (e.g. Candidate), a one character label for the subject (e.g. 'c'), and the number of additional design factors ([Facets](https://github.com/G-String-Legacy/GS_MV/wiki/Facet)).
+> Specify the subject (e.g. Candidate), a one character label for the subject (e.g. 'c'), the number of additional design factors ([Facets](https://github.com/G-String-Legacy/GS_MV/wiki/Facet)), and select 'nested' if the facet is under another facet.
 
-
+Step 4:
+> Specify the additional facets by name, label and whether they are crossed, nested, or replicating
 
 
 
