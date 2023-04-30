@@ -22,7 +22,7 @@ Step 6:
 > Grab and drag the labels in the 'Nested' column over to the 'Crossed' column over the label, under which they are nested.
 
 Step 7:
-> Select the data file from the file menu, then **Skip** the leading columns that contain Facet indices.
+> Select the data file from the file menu, then **Skip** the leading columns that contain Facet indices rather than scores.
 
 Step 8:
 > Specify sample sizes for each facet (pay attention to any nesting).
