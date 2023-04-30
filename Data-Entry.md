@@ -15,8 +15,23 @@ Step 3:
 Step 4:
 > Specify the additional facets by name, label and whether they are crossed, nested, or replicating
 
+Step 5:
+> Click on the label that changes with each new line in the datafile (an asterisk apears), then use the mouse to grab and drag the labels into the order of the data file.
 
+Step 6:
+> Grab and drag the labels in the 'Nested' column over to the 'Crossed' column over the label, under which they are nested.
 
+Step 7:
+> Select the data file from the file menu, then **Skip** the leading columns that contain Facet indices.
+
+Step 8:
+> Specify sample sizes for each facet (pay attention to any nesting).
+
+Step 9:
+> Choose whether to want to save a script, then scroll down to examine the first part of results.
+
+Step 10:
+> Examine the rest of results; you may perform D Analysis with each further step. Finally save the whole analysis to a text file ('File' > 'Save Results'.
 
 
 
