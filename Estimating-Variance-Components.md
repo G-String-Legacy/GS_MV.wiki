@@ -6,7 +6,7 @@ The concept of 'variance components' stems from a mathematical theory called 'Ge
 
 So, let's start with the 58 students answering 30 MCQ questions either correctly (score 1), or incorrectly (score 0). Thus, each student can get a minimum total score of 0, and a maximum of 30. The data file will have 58 rows and 31 columns. The first column contains the corresponding student index (to be ignored), the subsequent fields the individual question scores (0 or 1). The mean score over all the students and questions is 0.58966 = &mu;<sub>0</sub>, which also corresponds to the probability of an average student getting the answer to an average question right.
 
-But 'average' student, and 'average' question are theoretical constructs. In reality, students (s) differ by their ability, questions (q) by their easiness, and different students have different predilections for different kinds of questions. In generalizabilty jargons, these deviations from average are called 'effects.
+But 'average' student, and 'average' question are theoretical constructs. In reality, students (s) differ by their ability, questions (q) by their easiness, and different students have different predilections for different kinds of questions. In generalizabilty jargons, these deviations from average are called 'effects'.
 
 In fact, there is a set of **effects** (&epsilon;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the theoretical score (S) for student _i_ answering question _j_ should be:
 
