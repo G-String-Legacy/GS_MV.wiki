@@ -18,6 +18,6 @@ $\qquad \large\sum\limits_{i=0}^{30} \nu^s_i=0 \quad {(eqn: 2)}$,
 $\qquad \large\sum\limits_{j=0}^{58} \nu^q_j=0 \quad {(eqn: 3)}$, 
 and $\qquad \large\sum\limits_{i=0}^{30}\sum\limits_{j=0}^{58}\nu^{sq}_{i,j}=0 \quad {(eqn: 4)}$
 
-and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect.
+and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect.
 
 
