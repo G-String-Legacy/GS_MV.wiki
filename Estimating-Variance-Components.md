@@ -11,11 +11,11 @@ But 'average' student, and 'average' question are theoretical constructs. In rea
 In fact, there is a set of **effects** (&epsilon;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the theoretical score (S) for student _i_ answering question _j_ should be:
 
 $$ \huge 
- S_{i,j} = \mu_0 + \epsilon^s_i + \epsilon^q_j + \epsilon^{sq}_{i,j} $$
+ S_{i,j} = \mu_0 + \epsilon^s_i + \epsilon^q_j + \epsilon^{sq}_{i,j} \quad {(eqn: 1)}$$
 
 Where 
-$\qquad \large\sum\limits_{i=0}^{30} \epsilon^s_i\equiv0$, 
-$\qquad \large\sum\limits_{j=0}^{58} \epsilon^q_j\equiv0 $, 
-and $\qquad \large\sum\limits_{i=0}^{30}\sum\limits_{j=0}^{58}\epsilon^{sq}_{i,j}\equiv0 $
+$\qquad \large\sum\limits_{i=0}^{30} \epsilon^s_i\equiv 0 \quad {(eqn: 2)}$, 
+$\qquad \large\sum\limits_{j=0}^{58} \epsilon^q_j\equiv 0 \quad {(eqn: 3)}$, 
+and $\qquad \large\sum\limits_{i=0}^{30}\sum\limits_{j=0}^{58}\epsilon^{sq}_{i,j}\equiv 0 \quad {(eqn: 4)}$
 
 
