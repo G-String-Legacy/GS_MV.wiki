@@ -22,4 +22,6 @@ and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the ea
 
 Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution.
 
+![Ability Effect](https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png)
+
 
