@@ -21,8 +21,14 @@ and $\qquad \large\sum\limits_{i=0}^{30}\sum\limits_{j=0}^{58}\nu^{sq}_{i,j}=0 \
 and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
 
 Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution.
+<table>
+   <tr>
+      <td>
+           <img src="https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png" alt="Ability effects"  width="500" height="500">
+      </td><td width = "500">
+           flowing text
+   </tr>
+</table>
 
-|:-----------------------------------------------------------------|:-------------------------------------------------------------:|
-|text |![Ability Effect](https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png)|
 
 
