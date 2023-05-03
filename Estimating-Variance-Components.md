@@ -32,5 +32,5 @@ The variance component for students' ability comes out as 0.04, which correspond
    </tr>
 </table>
 
-
+[**Next](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficient)
 
