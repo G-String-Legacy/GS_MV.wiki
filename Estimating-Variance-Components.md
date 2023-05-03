@@ -28,7 +28,7 @@ Let us now examine the properties of effects for a given effect, or interaction 
       </td><td width = "400">
   On this diagram the distribution of the 58 students' ability effects, as extracted by urGenova from the data file, are shown as a histogram in blue. The histogram looks more like a bactrian than a dromedary. One might be tempted to infer that the class is split into strivers and slackers. But that would be a wrong conclusion, for the data were, in fact, created by a random generator (G_String Simulation).
 
-The variance component for students' ability comes out as 0.04, which corresponds to a standard deviation of 0.2.
+The variance component for students' ability comes out as 0.04, which corresponds to a standard deviation of 0.2. The red curve shows the corresponding ideal Gaussian bell curve for the variance of 0.04. There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to a large rounding error.
    </tr>
 </table>
 
