@@ -25,7 +25,7 @@ Let us now examine the properties of effects for a given effect, or interaction 
    <tr>
       <td>
            <img src="https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png" alt="Ability effects"  width="500" height="500">
-      </td><td width = "500">
+      </td><td width = "400">
            flowing text
    </tr>
 </table>
