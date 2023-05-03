@@ -20,7 +20,7 @@ and $\qquad \large\sum\limits_{i=0}^{58}\sum\limits_{j=0}^{30}\nu^{sq}_{i,j}=0 \
 
 and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
 
-Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution.
+Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution. The variance components $\sigma^2_s$, $\sigma^2_q$, and $\sigma^2_{sq}$ are measures of the different effects' spread.
 <table>
    <tr>
       <td>
@@ -28,7 +28,7 @@ Let us now examine the properties of effects for a given effect, or interaction 
       </td><td width = "400">
   On this diagram the distribution of the 58 students' ability effects, as extracted by urGenova from the data file, are shown as a histogram in blue. The histogram looks more like a bactrian than a dromedary. One might be tempted to infer that the class is split into strivers and slackers. But that would be a wrong conclusion. For the data were, in fact, created by a random generator (G_String Simulation).
 
-The variance component for students' ability comes out as 0.04, which corresponds to a standard deviation of 0.2. The red curve shows the corresponding ideal Gaussian bell curve with a variance of 0.04. There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to a large rounding error.
+The variance component for students' ability comes out as $\sigma^2_s=0.04$, which corresponds to a standard deviation of 0.2. The red curve shows the corresponding ideal Gaussian bell curve with a variance of 0.04. There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to a large rounding error.
    </tr>
 </table>
 
