@@ -8,10 +8,10 @@ So, let's start with the 58 students answering 30 MCQ questions either correctly
 
 But 'average' student, and 'average' question are theoretical constructs. In reality, students (s) differ by their ability, questions (q) by their easiness, and different students have different predilections for different kinds of questions. In generalizabilty jargon these deviations from average are called '**effects**'.
 
-In fact, there is a set of effects (&nu;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the score (S) for student _i_ answering question _j_ can be expressed as:
+In fact, there is a set of effects (&nu;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the score (X) for student _i_ answering question _j_ can be expressed as:
 
 $$ \huge 
- S_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \quad {(eqn: 1)}$$
+ X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \quad {(eqn: 1)}$$
 
 Where 
 $\qquad \large\sum\limits_{i=0}^{58} \nu^s_i=0 \quad {(eqn: 2)}$, 
