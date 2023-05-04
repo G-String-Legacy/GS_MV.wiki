@@ -30,7 +30,7 @@ Let us now examine the properties of effects for a given effect, or interaction 
  
 The variance component for students' ability comes out as $\sigma^2_s=0.04$, which corresponds to a standard deviation of 0.2. The red curve shows the corresponding ideal Gaussian bell curve with a variance of 0.04. 
 
-There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to a large rounding error.
+There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to large rounding errors.
    </tr>
 </table>
 
