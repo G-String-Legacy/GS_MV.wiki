@@ -8,7 +8,7 @@ So, let's start with the 58 students answering 30 MCQ questions either correctly
 
 But 'average' student, and 'average' question are theoretical constructs. In reality, students (s) differ by their ability, questions (q) by their easiness, and different students have different predilections for different kinds of questions. In generalizabilty jargon these deviations from average are called '**effects**'.
 
-In fact, there is a set of effects (&nu;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the score (X) for student _i_ answering question _j_ can be expressed as:
+In fact, there is a set of effects (&nu;) associated with each facet, as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the score (X<sub>i,j</sub>) for student _i_ answering question _j_ can be expressed as:
 
 $$ \huge 
  X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \quad {(eqn: 1)}$$
@@ -20,7 +20,7 @@ and $\qquad \large\sum\limits_{i=0}^{58}\sum\limits_{j=0}^{30}\nu^{sq}_{i,j}=0 \
 
 and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
 
-Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero, which holds for all effects &nu;. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution. Each effect carries it's own variance, and we call these the 'varience component' of the corresponding facet. Most importantly, under the General Linear Model the variance of a sum is the sum of its component variancess.
+Let us now examine the properties of effects for a given effect, or interaction of effects. Since students don't know much about the ability of their colleagues, the ability effects are random values, and because of equation 2 they must be more or less symmetrically distributed around zero, which holds for all effects &nu;. As in most distributions, values get rarer, the further you move from the mean. That, in fact, defines a bell-curve distribution. Each effect carries it's own variance, and we call these the 'varience component' of the corresponding facet. Most importantly, under the General Linear Model the variance of a sum is the sum of its component variances.
 
 The variance components $\sigma^2_s$, $\sigma^2_q$, and $\sigma^2_{sq}$ are measures of the different effects' spread.
 <table>
