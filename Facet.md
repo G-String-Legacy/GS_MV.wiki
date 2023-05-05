@@ -1,4 +1,4 @@
-[**Return**](https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis)
+[**Return**](https://github.com/G-String-Legacy/GS_MV/wiki/Estimating-Variance-Components)
 
 In 'generalizability' jargon design factors are called '**Facets**'. There are three types of facets:
 ### Facet of Differentiation
