@@ -28,11 +28,11 @@ The variance components $\sigma^2_s$, $\sigma^2_q$, and $\sigma^2_{sq}$ are meas
       <td>
            <img src="https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png" alt="Ability effects"  width="500" height="450">
       </td><td width = "400">
-  On this diagram the distribution of the 58 students' ability effects, as extracted by urGenova from the data file, are shown as a histogram in blue. The histogram looks more like a bactrian than a dromedary. One might be tempted to infer that the class is split into strivers and slackers. But that would be a wrong conclusion. For the data were, in fact, created by a random number generator (G_String Simulation).
+  On this diagram the distribution of the 58 students' ability effects, as extracted by urGenova from the data file, are shown as a histogram in blue. The histogram resembles a bactrian more than a dromedary. One might be tempted to infer that the class is split into strivers and slackers. But that would be a wrong conclusion. For the data were, in fact, created by a random number generator (G_String Simulation).
  
 The variance component for students' ability comes out as $\sigma^2_s=0.04$, which corresponds to a standard deviation of 0.2. The red curve shows the corresponding ideal Gaussian bell curve with a variance of 0.04. 
 
-There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either 'true' or 'false', which leads to large rounding errors.
+There are two reasons for the discrepancy between actual and expected data. Firstly, 58 students represent a relatively small statistical sample, and secondly, the continuous effect values can only express themselves as either score 0, or score 1, which leads to large rounding errors.
    </tr>
 </table>
 
