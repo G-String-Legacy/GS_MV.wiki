@@ -1,4 +1,4 @@
-[**Return**](https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis)
+[**Return**](https://github.com/G-String-Legacy/GS_MV/wiki/Data-Entry)
 
 Most of G_String's 'heavy lifting' is done in step 9 by a C++ routine called urGenova designed by Prof. Robert L. Brennan, who has kindly given his permission to include it in this software. From the raw score data, and the full set of design parameters urGenova extracts estimates of the so called 'Variance Components' for each facet and their combinations. The variance components, in turn, are then used to calculate the G-Coefficients and perform D-Analysis.
 
