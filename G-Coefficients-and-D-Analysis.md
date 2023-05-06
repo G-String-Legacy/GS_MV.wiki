@@ -11,7 +11,7 @@ $$
 More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. And &sigma;<sup>2</sup><sub>s</sub> forms the nominator, because in our example 'student' is the facet of differentiation, correspondingly, the nominator is designated as &sigma;<sup>2</sup>(&tau;) in the literature. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
-As we have seen, its mean is calculated as: 
+As we have seen, its arithmetic mean is calculated as: 
 
 $$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad {(6)}$$
 and its variance:
