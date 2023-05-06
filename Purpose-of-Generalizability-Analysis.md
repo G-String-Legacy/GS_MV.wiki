@@ -1,5 +1,3 @@
-**<a href="https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis">Return</a>**
-
 **The purpose of a test is to rate the qualities of subjects (including people), the purpose of Generalizability Analysis is to rate the quality of a test!**
 
 * In a performance test, subjects have to perform a number of tasks.
