@@ -1,6 +1,6 @@
-A good test has to measure what it claims to measure. Performance tests provide mean test scores for candidates $\overline X_{i} =\frac{1}{30} \sum \limits_{j=0}^{30}X_{i,j}$, but claim to rate their ability. The more the test scores of candidates reflect their abilities, the more generalizable is the test.
+A good test has to measure what it claims to measure. Performance tests provide mean test scores for candidates $\overline X_{i} =\frac{1}{30} \sum \limits_{j=0}^{29}X_{i,j}$, but claim to rate their ability. The more the test scores of candidates reflect their abilities, the more generalizable is the test.
 
-The test results of record are the mean scores of each student. But desired ranking of students depends on their ability. So the indicator of test quality (G Coefficient) is the ratio of the variance of student ability effect to the variance of their mean scores. In other words: "how much of the score variance is explained by the ability effect variance?". Mathematically, that looks like this:
+The test results of record are the mean scores of each student. But desired ranking of students depends on their ability. So the indicator of test quality (G Coefficient) is the ratio of the variance of student ability effect to the variance of their mean scores. In other words: "how much of the test score variance is explained by the ability effect variance?". Mathematically, that looks like this:
 
 $$
 \huge
@@ -8,7 +8,20 @@ $$
 \qquad {(5)}
 $$
 
-More generally speaking, the literature recognizes two types of G Coefficient: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. And &sigma;<sup>2</sup><sub>s</sub> forms the nominator, because in our example 'student' is the facet of differentiation, correspondingly, the nominator is designated as &sigma;<sup>2</sup>(&tau;) in the general case. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
+More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. And &sigma;<sup>2</sup><sub>s</sub> forms the nominator, because in our example 'student' is the facet of differentiation, correspondingly, the nominator is designated as &sigma;<sup>2</sup>(&tau;) in the literature. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
-As we have seen, its mean is calculated as: $$\overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad {(6)}$$
+As we have seen, its mean is calculated as: 
+
+$$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad {(6)}$$
+and its variance:
+
+$$\large \sigma^2 (y) = \frac{1}{N-1} \sum \limits_{k=0}^{N-1}(y_{k}-\overline y)^{2} \qquad {(7)}$$
+
+It turns out, however, that the mean $\overline y$ no longer has a fixed value, it now has its own, admittedly smaller variance:
+
+$$\large \sigma^{2} (\overline y)=\frac{\sigma^2 (y)}{N} \qquad {(8)}$$
+
+Let us now get back to the output of urGenova, after it has processed the data entered, we are looking at the variance components for the two facets - student, question, and their interaction:
+
+![Variance Components](img/mcqResults.png)
