@@ -1,5 +1,3 @@
-[**Return**](https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis)
-
 Step 0:
 > Select one of the 3 modes: 'Analyze regular', 'Analyze with Replication', or 'Synthesize'; in each mode you can choose between manual data entry, and data entry from an existing script file.
 
