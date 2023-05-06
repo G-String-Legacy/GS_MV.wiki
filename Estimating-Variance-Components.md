@@ -11,12 +11,12 @@ But 'average' student, and 'average' question are theoretical constructs. In rea
 In fact, there is a set of effects (&nu;) associated with each [facet](https://github.com/G-String-Legacy/GS_MV/wiki/Facet), as well as with their various permitted combinations. The size of each set is determined by the sample size of its facet. Thus, the General Linear Model postulates that the score (X<sub>i,j</sub>) for student _i_ answering question _j_ can be expressed as:
 
 $$ \huge 
- X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \quad {(eqn: 1)}$$
+ X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \quad {(1)}$$
 
 Where 
-$\qquad \large\sum\limits_{i=0}^{58} \nu^s_i=0 \quad {(eqn: 2)}$, 
-$\qquad \large\sum\limits_{j=0}^{30} \nu^q_j=0 \quad {(eqn: 3)}$, 
-and $\qquad \large\sum\limits_{i=0}^{58}\sum\limits_{j=0}^{30}\nu^{sq}_{i,j}=0 \quad {(eqn: 4)}$
+$\qquad \large\sum\limits_{i=0}^{58} \nu^s_i=0 \quad {(2)}$, 
+$\qquad \large\sum\limits_{j=0}^{30} \nu^q_j=0 \quad {(3)}$, 
+and $\qquad \large\sum\limits_{i=0}^{58}\sum\limits_{j=0}^{30}\nu^{sq}_{i,j}=0 \quad {(4)}$
 
 and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
 
