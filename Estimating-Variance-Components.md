@@ -14,9 +14,9 @@ $$ \huge
  X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \qquad {(1)}$$
 
 Where 
-$\qquad \large\sum\limits_{i=0}^{58} \nu^s_i=0 \quad {(2)}$, 
-$\qquad \large\sum\limits_{j=0}^{30} \nu^q_j=0 \quad {(3)}$, 
-and $\qquad \large\sum\limits_{i=0}^{58}\sum\limits_{j=0}^{30}\nu^{sq}_{i,j}=0 \quad {(4)}$
+$\qquad \large\sum\limits_{i=0}^{57} \nu^s_i=0 \quad {(2)}$, 
+$\qquad \large\sum\limits_{j=0}^{29} \nu^q_j=0 \quad {(3)}$, 
+and $\qquad \large\sum\limits_{i=0}^{57}\sum\limits_{j=0}^{29}\nu^{sq}_{i,j}=0 \quad {(4)}$
 
 and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
 
