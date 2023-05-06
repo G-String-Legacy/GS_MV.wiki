@@ -5,6 +5,6 @@ The test results of record are the mean scores of each student. But desired rank
 $$
 \huge
 \text{G Coefficient} = \frac{\sigma^2_s}{\sigma^2_X}
-{(5)}
+\qquad {(5)}
 $$
 
