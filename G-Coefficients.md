@@ -18,10 +18,20 @@ and its variance:
 
 $$\large \sigma^2 (y) = \frac{1}{N-1} \sum \limits_{k=0}^{N-1}(y_{k}-\overline y)^{2} \qquad {(7)}$$
 
-It turns out, however, that the mean $\overline y$ no longer has a fixed value, it now has its own, admittedly smaller variance:
+It turns out, however, that the mean $\overline y$ no longer has a fixed value, it now has its own, admittedly smaller variance (variance of the mean):
 
 $$\large \sigma^{2} (\overline y)=\frac{\sigma^2 (y)}{N} \qquad {(8)}$$
 
 Let us now get back to the output of urGenova, after it has processed the data entered, we are looking at the variance components for the two facets - student, question, and their interaction:
 
 ![Variance Components](img/mcqResults.png)
+
+We are left with figuring out, how to express $\sigma^2_{\overline{X_i}}$ in terms of the calculated variance components. We must keep in mind that we are interested in the variance of the facet of differentiation in relationship to the total score variance, i.e. averaged over all facets of generalisation. This leads us to the following expression:
+
+$$
+\huge
+\text{G Coefficient} = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(rest)}
+\qquad {(9)}
+$$
+
+where &tau; stands for the facet of differentiation.
