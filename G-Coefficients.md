@@ -60,6 +60,6 @@ where &sigma;<sup>2</sup>(&Delta;) is the sum of all variance components, except
 
 **As a general convention, E&rho;<sup>2</sup> should have at least a value of 0.80 for 'High Stakes Exams'.**
 
-[**Next**](https://github.com/G-String-Legacy/GS_MV/wiki/D.Study)
+[**Next**](https://github.com/G-String-Legacy/GS_MV/wiki/D-Studies)
 
 
