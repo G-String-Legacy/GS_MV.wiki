@@ -1,1 +1,1 @@
-uhuighg
+Whereas G Studies determine the G Coefficients of an actual test, D Studies help with 'what if' scenarios, i.e. in finding most cost effective designs for actual tests, based on preliminary variance components from pilot studies.
