@@ -8,6 +8,5 @@ So let's look at the result of the G Study:
 
 Now lets look how we do a D Study:
 
-![G Study results](img/D_Study_2a.png)
 
-[**D Results**](D-Study-Result)
+[![G Study results](img/D_Study_2a.png)](D-Study-Result)
