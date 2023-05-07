@@ -36,5 +36,5 @@ There are two reasons for the discrepancy between actual and expected data. Firs
    </tr>
 </table>
 
-[**Next**](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficients-and-D-Analysis)
+[**Next**](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficients)
 
