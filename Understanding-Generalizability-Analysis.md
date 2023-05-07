@@ -4,10 +4,11 @@
 
 It is important to understand the terms ['task'](https://github.com/G-String-Legacy/GS_MV/wiki/Task), ['score'](https://github.com/G-String-Legacy/GS_MV/wiki/Score), and ['rank'](https://github.com/G-String-Legacy/GS_MV/wiki/Ranking) as they are used in this context, as well as the statistical terms [mean](https://en.wikipedia.org/wiki/Mean), and [variance](https://en.wikipedia.org/wiki/Variance). The mean is a measure of a data set's communality, the variance a measure of its divergence.
 
-G_String performs Generalizability Analysis in three stages:
+G_String performs Generalizability Analysis in four stages:
 ### 1. [It leads users through the data entry process step-by-step](https://github.com/G-String-Legacy/GS_MV/wiki/Data-Entry) 
 ### 2. [It estimates the variance component associated with each design factor](https://github.com/G-String-Legacy/GS_MV/wiki/Estimating-Variance-Components)
-### 3. [It calculates the 'G-Coefficients', and permits 'D-Analysis'](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficients-and-D-Analysis)
+### 3. [It calculates the 'G-Coefficients'](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficients)
+### 4. [It permits D Analysis](https://github.com/G-String-Legacy/GS_MV/wiki/D.Analysis)
 
 ***
 
