@@ -56,8 +56,10 @@ $$
 \qquad {(11)}
 $$
 
-where &sigma;<sup>2</sup>(&delta;) is the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size of such (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&Delta;) the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule III.**).
+where &sigma;<sup>2</sup>(&Delta;) is the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&delta;) the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size product of such (**Brennan's Rule III.**)
 
 **As a general convention, E&rho;<sup>2</sup> should have at least a value of 0.80 for 'High Stakes Exams'.**
+
+[**Next**](https://github.com/G-String-Legacy/GS_MV/wiki/D.Study)
 
 
