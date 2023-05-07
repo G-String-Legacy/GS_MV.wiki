@@ -34,7 +34,7 @@ $$
 \qquad {(9)}
 $$
 
-where &sigma;<sup>2</sup>(&tau;); stands for the sum of all variance components that contain the facet of differentiation, but not any facets of generalization (**Brennan Rule I.**). 
+where &sigma;<sup>2</sup>(&tau;); stands for the sum of all variance components that contain the facet of differentiation, but not any facets of generalization (**Brennan's Rule I.**). 
 
 Depending on the type of G Coefficient we want to calculate, formula (9) becomes:
 
@@ -56,6 +56,8 @@ $$
 \qquad {(11)}
 $$
 
-where &sigma;<sup>2</sup>(&delta;) is the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size of such (**Brennan Rule II.**), and &sigma;<sup>2</sup>(&Delta;) the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan Rule III.**).
+where &sigma;<sup>2</sup>(&delta;) is the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size of such (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&Delta;) the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule III.**).
+
+**As a general convention, E&rho;<sup>2</sup> should have at least a value of 0.80 for 'High Stakes Exams'**
 
 
