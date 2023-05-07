@@ -4,4 +4,4 @@ Once we know the variance components, the G Coefficients depend only on the samp
 
 So let's look at the result of the G Study:
 
-![G Study results](D_Study_1a.png)
+![G Study results](img/D_Study_1a.png)
