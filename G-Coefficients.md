@@ -8,7 +8,7 @@ $$
 \qquad {(5)}
 $$
 
-More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. And &sigma;<sup>2</sup><sub>s</sub> forms the nominator, because in our example 'student' is the facet of differentiation, correspondingly, the nominator is designated as &sigma;<sup>2</sup>(&tau;) in the literature. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
+More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
 As we have seen, its arithmetic mean is calculated as: 
@@ -34,4 +34,28 @@ $$
 \qquad {(9)}
 $$
 
-where &tau; stands for the facet of differentiation.
+where &sigma;<sup>2</sup>(&tau;); stands for the sum of all variance components that contain the facet of differentiation, but not any facets of generalization (**Brennan Rule I.**). 
+
+Depending on the type of G Coefficient we want to calculate, formula (9) becomes:
+
+$$
+\large
+\text{Generalization coefficient:   } 
+\huge\qquad
+E\rho^2 = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(\delta)}
+\qquad {(10)}
+$$
+
+or
+
+$$
+\large
+\text{Index of dependability:   } 
+\huge\qquad
+\Phi = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(\Delta)}
+\qquad {(11)}
+$$
+
+where &sigma;<sup>2</sup>(&delta;) is the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size of such (**Brennan Rule II.**), and &sigma;<sup>2</sup>(&Delta;) the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan Rule III.**).
+
+
