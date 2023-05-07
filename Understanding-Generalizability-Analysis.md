@@ -8,7 +8,7 @@ G_String performs Generalizability Analysis in four stages:
 ### 1. [It leads users through the data entry process step-by-step](https://github.com/G-String-Legacy/GS_MV/wiki/Data-Entry) 
 ### 2. [It estimates the variance component associated with each design factor](https://github.com/G-String-Legacy/GS_MV/wiki/Estimating-Variance-Components)
 ### 3. [It calculates the 'G Coefficients'](https://github.com/G-String-Legacy/GS_MV/wiki/G-Coefficients)
-### 4. [It permits D Analysis](https://github.com/G-String-Legacy/GS_MV/wiki/D-Studies)
+### 4. [It permits D Studies](https://github.com/G-String-Legacy/GS_MV/wiki/D-Studies)
 
 ***
 
