@@ -56,7 +56,9 @@ $$
 \qquad {(11)}
 $$
 
-where &sigma;<sup>2</sup>(&Delta;) is the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&delta;) the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size product of such (**Brennan's Rule III.**)
+where &sigma;<sup>2</sup>(&Delta;) is the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&delta;) the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size product of such. (**Brennan's Rule III.**)
+
+Both Brennan's Rule II, and Brennan's Rule III require summing variances of means. According to equation 8 this requires division of the sample variance by the total number of sample items. For sets variances of single facet sets, this is simply the sample size of this facet. For purely crossed facets, it becomes the product of the facet sample sizes. But in the case of nested facets, there are multiple sample sizes, depending on the value of the nesting facet. In this case it becomes necessary to first calculate a mean of sample sizes for the nested facet. But it is no longer the arithmetic mean, the [harmonic mean](https://en.wikipedia.org/wiki/Harmonic_mean) is required.
 
 **As a general convention, E&rho;<sup>2</sup> should have at least a value of 0.80 for 'High Stakes Exams'.**
 
