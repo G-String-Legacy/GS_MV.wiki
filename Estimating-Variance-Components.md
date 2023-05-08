@@ -11,14 +11,13 @@ In fact, there is a set of effects (&nu;) associated with each [facet](https://g
 $$ \huge 
  X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \qquad {(1)}$$
 
-Where 
+Where $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction), and 
+
 $\qquad \large\sum\limits_{i=0}^{57} \nu^s_i=0 \quad {(2)}$, 
 $\qquad \large\sum\limits_{j=0}^{29} \nu^q_j=0 \quad {(3)}$, 
 and $\qquad \large\sum\limits_{i=0}^{57}\sum\limits_{j=0}^{29}\nu^{sq}_{i,j}=0 \quad {(4)}$
 
-and $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction).
-
-Let us now examine the properties of effects for a given facet, or interaction of facets. Since students don't know much about the ability of their colleagues, the ability effects must be considered as random values, and because of equation (2) they must be more or less symmetrically distributed around zero, which holds for effect sets of all facets and of their interactions. As in most distributions, values get rarer, the further you move from zero. That, in fact, defines a bell-curve distribution. Each effect set distribution has its own variance, and we call these the 'varience component' of the corresponding facet. Most importantly, under the General Linear Model the variance of a sum is the sum of its component variances.
+Let us now examine the properties of effects for a given facet, or interaction of facets. Since students don't know much about the ability of their colleagues, the ability effects must be considered to be random values, and because of equation (2) they must be more or less symmetrically distributed around zero, which holds for effect sets of all facets and of their interactions. As in most distributions, values get rarer, the further you move from zero. That, in fact, defines a bell-curve distribution. Each effect set distribution has its own variance, and we call these the 'varience component' of the corresponding facet. Most importantly, under the General Linear Model the variance of a sum is the sum of its component variances.
 
 The variance components $\sigma^2_s$, $\sigma^2_q$, and $\sigma^2_{sq}$ are measures of the different effects' spread.
 <table>
