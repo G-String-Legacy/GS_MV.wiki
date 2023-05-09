@@ -8,7 +8,7 @@ $$
 \qquad {(5)}
 $$
 
-More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, anf &Phi;, depending on how the student score variance has been defined. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
+More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, and &Phi;, depending on how the student score variance has been defined. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
 As we have seen, its arithmetic mean is calculated as: 
