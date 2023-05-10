@@ -11,7 +11,7 @@ In fact, there is a set of effects (&nu;) associated with each [facet](https://g
 $$ \huge 
  X_{i,j} = \mu_0 + \nu^s_i + \nu^q_j + \nu^{sq}_{i,j} \qquad {(1)}$$
 
-Where $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction), and 
+Where $\nu^s_i$ stands for the ability effect of student _i_, $\nu^q_j$ for the easiness effect of question _j_, and $\nu^{sq}_{i,j}$ for their cross-effect (interaction), with 
 
 $\qquad \large\sum\limits_{i=0}^{57} \nu^s_i=0 \quad {(2)}$, 
 $\qquad \large\sum\limits_{j=0}^{29} \nu^q_j=0 \quad {(3)}$, 
