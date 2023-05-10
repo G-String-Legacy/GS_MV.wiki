@@ -23,7 +23,7 @@ The variance components $\sigma^2_s$, $\sigma^2_q$, and $\sigma^2_{sq}$ are meas
 <table>
    <tr>
       <td>
-           <img src="https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png" alt="Ability effects"  width="500" height="500">
+           <img src="https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqAbility.png" alt="Ability effects"  width="500" height="450">
       </td><td width = "400">
   On this diagram the distribution of the 58 students' ability effects, as extracted by urGenova from the data file, are shown as a histogram in blue. The histogram resembles a bactrian more than a dromedary. One might be tempted to infer that the class is split into strivers and slackers. But that would be a wrong conclusion. For the data were, in fact, created by a random number generator (G_String Simulation).
  
