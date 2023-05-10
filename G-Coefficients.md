@@ -5,7 +5,7 @@ The test results of record are the mean scores of each student. But desired rank
 $$
 \huge
 \text{G Coefficient} = \frac{\sigma^2_s}{\sigma^2_{\overline{X_i}}}
-\qquad {(5)}
+\qquad \text{(Equation 2)}
 $$
 
 More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, and &Phi;, depending on how the student score variance has been defined. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
@@ -13,14 +13,14 @@ More generally speaking, the literature recognizes two types of G Coefficients: 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
 As we have seen, its arithmetic mean is calculated as: 
 
-$$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad {(6)}$$
+$$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad \text{(Equation 3}$$
 and its variance:
 
-$$\large \sigma^2 (y) = \frac{1}{N-1} \sum \limits_{k=0}^{N-1}(y_{k}-\overline y)^{2} \qquad {(7)}$$
+$$\large \sigma^2 (y) = \frac{1}{N-1} \sum \limits_{k=0}^{N-1}(y_{k}-\overline y)^{2} \qquad \text{(Equation 4)}$$
 
 It turns out, however, that the mean $\overline y$ no longer has a fixed value, it now has its own, admittedly smaller variance (variance of the mean):
 
-$$\large \sigma^{2} (\overline y)=\frac{\sigma^2 (y)}{N} \qquad {(8)}$$
+$$\large \sigma^{2} (\overline y)=\frac{\sigma^2 (y)}{N} \qquad \text{(Equation 5)}$$
 
 Let us now get back to the output of urGenova, after it has processed the data entered, we are looking at the variance components for the two facets - student, question, and their interaction:
 
@@ -31,7 +31,7 @@ We are left with figuring out, how to express $\sigma^2_{\overline{X_i}}$ in ter
 $$
 \huge
 \text{G Coefficient} = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(rest)}
-\qquad {(9)}
+\qquad \text{(Equation 6)}
 $$
 
 where &sigma;<sup>2</sup>(&tau;); stands for the sum of all variance components that contain the facet of differentiation, but not any facets of generalization (**Brennan's Rule I.**). 
@@ -43,7 +43,7 @@ $$
 \text{Generalization coefficient:   } 
 \huge\qquad
 E\rho^2 = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(\delta)}
-\qquad {(10)}
+\qquad \text{Equation 7)}
 $$
 
 or
@@ -53,7 +53,7 @@ $$
 \text{Index of dependability:   } 
 \huge\qquad
 \Phi = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(\Delta)}
-\qquad {(11)}
+\qquad \text{(Equation 8)}
 $$
 
 where &sigma;<sup>2</sup>(&Delta;) is the sum of all variance components, except for &sigma;<sup>2</sup>(&tau;) itself, divided by the size product of the respective facets of generalization (**Brennan's Rule II.**), and &sigma;<sup>2</sup>(&delta;) the sum of all variance components that contains the facet of differentiation and at least one facet of generalization, divided by the sample size product of such. (**Brennan's Rule III.**)
