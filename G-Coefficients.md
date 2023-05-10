@@ -13,7 +13,7 @@ More generally speaking, the literature recognizes two types of G Coefficients: 
 Let us consider a set of N random numbers y<sub>k</sub>, where k ranges from 0 to N-1. 
 As we have seen, its arithmetic mean is calculated as: 
 
-$$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad \text{(Equation 3}$$
+$$\large \overline y =\frac{1}{N} \sum \limits_{k=0}^{N-1}y_{k} \qquad \text{(Equation 3)}$$
 and its variance:
 
 $$\large \sigma^2 (y) = \frac{1}{N-1} \sum \limits_{k=0}^{N-1}(y_{k}-\overline y)^{2} \qquad \text{(Equation 4)}$$
@@ -24,7 +24,7 @@ $$\large \sigma^{2} (\overline y)=\frac{\sigma^2 (y)}{N} \qquad \text{(Equation 
 
 Let us now get back to the output of urGenova, after it has processed the data entered, we are looking at the variance components for the two facets - student, question, and their interaction:
 
-![Variance Components](img/mcqResults.png)
+![Variance Components](https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqResults.png)
 
 We are left with figuring out, how to express $\sigma^2_{\overline{X_i}}$ in terms of the calculated variance components. We must keep in mind that we are interested in the variance of the facet of differentiation in relationship to the total score variance, i.e. averaged over all facets of generalization. This leads us to the following expression:
 
@@ -43,7 +43,7 @@ $$
 \text{Generalization coefficient:   } 
 \huge\qquad
 E\rho^2 = \frac{\sigma^2 (\tau)}{\sigma^2(\tau)+ \sigma^2(\delta)}
-\qquad \text{Equation 7)}
+\qquad \text{(Equation 7)}
 $$
 
 or
