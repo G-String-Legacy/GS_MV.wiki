@@ -16,6 +16,6 @@
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
 * [JavaDoc](https://htmlpreview.github.io/?https://raw.githubusercontent.com/Papa-26/GS_LV/papaMaster/doc/org.gsusers.gsmv/org/gsusers/gsmv/package-summary.html)
 * [Block Diagram](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
-* [Algorithms](https://github.com/Papa-26/GS_LV/wiki/img/UnderConstruction.png)
+* [Algorithms](https://github.com/Papa-26/GS_LV/wiki/Algorithms)
 
 **[Bibliography](https://github.com/G-String-Legacy/GS_MV/wiki/Bibliography)**
