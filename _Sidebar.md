@@ -4,7 +4,7 @@
 
 **[Download G_String_M](https://github.com/Papa-26/GS_LV/releases)**
   
-**[Download G_String Manual (old)](https://github.com/Papa-26/GS_LV/blob/papaMaster/Support/Manual.pdf)**
+**[View G_String Manual](https://github.com/Papa-26/GS_LV/blob/papaMaster/Support/Manual.pdf)**
   
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
