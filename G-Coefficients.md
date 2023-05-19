@@ -4,8 +4,8 @@ The test results of record are the mean scores of each student. But desired rank
 
 $$
 \huge
-\text{G Coefficient} = \frac{\sigma^2_s}{\sigma^2_{\overline{X_i}}}
-\qquad \text{(Equation 2)}
+{\text{G Coefficient} = \frac{\sigma^2_s}{\sigma^2(\overline{X_i})}
+\qquad \text{(Equation 2)}}
 $$
 
 More generally speaking, the literature recognizes two types of G Coefficients: E&rho;<sup>2</sup>, and &Phi;, depending on how the student score variance has been defined. Unfortunately we don't get around looking more carefully at 'variance', and how it is calculated. 
