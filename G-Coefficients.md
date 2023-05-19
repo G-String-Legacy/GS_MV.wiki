@@ -29,7 +29,7 @@ Let us now get back to the output of urGenova, after it has processed the data e
 
 ![Variance Components](https://github.com/G-String-Legacy/GS_MV/wiki/img/mcqResults.png)
 
-We are left with figuring out, how to express $\sigma^2_{\overline{X_i}}$ in terms of the calculated variance components. We must keep in mind that we are interested in the variance of the facet of differentiation in relationship to the total score variance, i.e. averaged over all facets of generalization. This leads us to the following expression:
+We are left with figuring out, how to express $\sigma^2(\overline{X_i})$ in terms of the calculated variance components. We must keep in mind that we are interested in the variance of the facet of differentiation in relationship to the total score variance, i.e. averaged over all facets of generalization. This leads us to the following expression:
 
 $$
 \huge
