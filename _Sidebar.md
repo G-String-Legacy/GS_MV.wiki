@@ -9,6 +9,7 @@
 **<a href="https://papaworx.com/HOP/Manual.pdf">Download the G_String Manual</a>**
 
 **Youtubes**
+
 *[Generalizability Analysis I: Facets & Variance](https://youtu.be/F1OztNLIOWQ)*
   
 **For G_String_M users*** 
