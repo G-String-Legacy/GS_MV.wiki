@@ -11,6 +11,7 @@
 **Youtubes**
 * [Generalizability Analysis I: Facets & Variance](https://youtu.be/F1OztNLIOWQ)
 * [Generalizability Analysis II: Systematic Bias](https://youtu.be/Dq_vbchoL7Q)
+* [Generalizability Analysis III: Missing Data, and Replications](https://youtu.be/Hwb4Ezy8dRQ)
   
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
