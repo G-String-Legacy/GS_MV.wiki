@@ -9,9 +9,9 @@
 **<a href="https://papaworx.com/HOP/Manual.pdf">Download the G_String Manual</a>**
 
 **Youtubes**
-* [Generalizability Analysis I: Facets & Variance](https://www.youtube.com/watch?v=KPPlv9dCOno)
-* [Generalizability Analysis II: Systematic Bias](https://youtu.be/Dq_vbchoL7Q)
-* [Generalizability Analysis III: Missing Data, and Replications](https://youtu.be/Hwb4Ezy8dRQ)
+* [Generalizability Analysis I: Facets & Variance](https://youtu.be/484voXQTPiA)
+* [Generalizability Analysis II: Systematic Bias](https://youtu.be/jeQbaMsMfio)
+* [Generalizability Analysis III: Missing Data, and Replications](https://youtu.be/G0lkY80kxRA)
   
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
