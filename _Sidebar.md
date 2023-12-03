@@ -23,5 +23,6 @@
 * [Source Code](https://github.com/Papa-26/GS_LV/tree/papaMaster/src/main)
 * [Block Diagram](https://github.com/Papa-26/GS_LV/wiki/Block-Diagram)
 * [Algorithms](https://github.com/Papa-26/GS_LV/wiki/Algorithms)
+* [https://Papa-26.github.io](JavaDoc)
 
 **[Bibliography](https://github.com/G-String-Legacy/GS_MV/wiki/Bibliography)**
