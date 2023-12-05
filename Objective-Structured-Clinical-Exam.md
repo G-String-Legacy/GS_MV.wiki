@@ -8,5 +8,5 @@ The Salerno Medical School runs an 'Objective Structured Clinical Exam' at the e
 * You can download the <a href="https://g-string-legacy.github.io/GS_MV/Cases/ctlAnaOSCE.txt">OSCE Analysis script</a>, and feed it step-by-step to G_String until you get the results.
 * You can download the <a href="https://g-string-legacy.github.io/GS_MV/Cases/ResultsOSCE.txt">the Results file</a> and compare it with your own results.
 * You can repeat the whole analysis, but at the end do a D-Study by trying out what happens, when you change the number of Stations, raters or items.
-* You can even download the <a href="https://g-string-legacy.github.io/GS_MV/Cases/ctlSynOSCE.doc">OSCE Synthesis script</a>, and experiment with creating your own synthetic data set.
+* You can even download the <a href="https://g-string-legacy.github.io/GS_MV/Cases/ctlSynOSCE.txt">OSCE Synthesis script</a>, and experiment with creating your own synthetic data set.
 
