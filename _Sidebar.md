@@ -16,7 +16,7 @@
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
 * [Understanding Generalizability Analysis](https://github.com/G-String-Legacy/GS_MV/wiki/Understanding-Generalizability-Analysis)
-* [Explore Generalizability Analysis with *R*](https://g-string-legacy.github.io/GS_MV/R/Brennan_2.nb.html)
+* [Explore Generalizability Analysis with **R**](https://g-string-legacy.github.io/GS_MV/R/Brennan_2.nb.html)
 * [When something doesn't seem to work](https://github.com/G-String-Legacy/GS_MV/wiki/When-something-doesn't-seem-to-work)
 * [How to join the User Group](https://github.com/G-String-Legacy/GS_MV/wiki/Joining-the-User-Group)
   
