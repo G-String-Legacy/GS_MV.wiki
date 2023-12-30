@@ -11,11 +11,11 @@ G_String is basically a user friendly shell around Robert Brennan's original bin
 
 **urGenova** takes a structured control script prepared by the user, and an appropriately formatted data file. It then performs the required ANOVA calculations, and returns the resulting variance components.
 
-**G_String** leads the user step-by-step to generate a syntactically correct control script, reads in the data file, executes urGenova and calculates the Generalizability Coefficients from the variance components.
+**G_String** leads the user step-by-step in generating a syntactically correct control script, reads in the data file, executes urGenova and calculates the Generalizability Coefficients from the variance components.
 
 In addition G_String 
 * can perform D-Studies, 
-* can extract replication sample sizes directly from the data file,
+* can extract replication sample sizes automatically from the data file,
 * can generate synthetic data files corresponding to urGenova control files.
 
 
