@@ -9,7 +9,7 @@ The G_String repository employs [Open Source strategy](https://github.com/G-Stri
 
 G_String is basically a user friendly shell around Robert Brennan's original binary code "urGenova".
 
-**urGenova** takes a structured control script prepared by the user, and an appropriately formated data file. It then performs the required ANOVA calculations, and returns the resulting variance components.
+**urGenova** takes a structured control script prepared by the user, and an appropriately formatted data file. It then performs the required ANOVA calculations, and returns the resulting variance components.
 
 **G_String** leads the user step-by-step to generate a syntactically correct control script, reads in the data file, executes urGenova and calculates the Generalizability Coefficients from the variance components.
 
