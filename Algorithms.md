@@ -1,2 +1,2 @@
-This section has low priority, since the source code is generally well commented. Individual, complex algorithms will be gradually added, as opportunity arises.
-(r.b.)
+This section discusses tricky algorithms used in the code. Individual explanations will be added gradually.
+
