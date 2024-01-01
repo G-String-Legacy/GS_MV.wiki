@@ -16,6 +16,6 @@ G_String is basically a user friendly shell around Robert Brennan's original bin
 In addition G_String 
 * can perform D-Studies, 
 * can extract replication sample sizes automatically from the data file,
-* can generate synthetic data files corresponding to urGenova control files.
+* can generate synthetic data files corresponding to urGENOVA control files.
 
 
