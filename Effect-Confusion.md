@@ -29,7 +29,7 @@ In other words. the same design has either 5 or 10 'effects', which are describe
 
 Actually, the logic behind it would be solid, if only three different terms were used for the three different 'effect' constructs.
 
-It really wouldn't matter, if we only use G-String for Analysis. Because there urGENOVA always calculates the effect according to column A, and matches it to the estimated variance component to effect according to the linear model (column C).
+It really wouldn't matter, if we only use G-String for Analysis. Because there urGENOVA always calculates the effect according to column A, and matches it to the estimated variance component for the effect according to the linear model (column C).
 
 But if we use G-String in the synthesis mode, urGENOVA has no data, and therefore can not produce the 10 effect descriptions according to either column A, or C. We therefore need a simple algorithm to determine the valid effects for a given design.
 
