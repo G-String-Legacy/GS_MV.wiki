@@ -27,7 +27,7 @@ In other words. the same design has either 5 or 10 'effects', which are describe
 | ri:s:q  |  32400  | risq  |
 | cri:s:q | 2462400 | crisq |
 
-Actually, the logic behind it is solid, if only three different terms were used for the three different 'effect' constructs.
+Actually, the logic behind it were solid, if only three different terms were used for the three different 'effect' constructs.
 
 It really wouldn't matter, if we only use G-String for Analysis. Because there urGENOVA always calculates the effect according to column A, and matches it to the estimated variance component to effect according to the linear model (column C).
 
