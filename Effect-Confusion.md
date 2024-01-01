@@ -1,4 +1,4 @@
-As result of its evolution the terminology of Generalizability Theory according to Brennan, when it comes to the term 'effect', is somewhat confusing. Let's examine it for the example of the ['Objective Structured Clinical Examination'](https://g-string-legacy.github.io/GS_MV/Cases/ResultsOSCE.txt) (OSCE) in the 'Hands-On" section.
+As result of its evolution the terminology of Generalizability Theory according to Brennan, when it comes to the term 'effect', is somewhat confusing. Let's examine it for the ['Objective Structured Clinical Examination'](https://g-string-legacy.github.io/GS_MV/Cases/ResultsOSCE.txt) (OSCE) in the 'Hands-On" section.
 
 We have five facets: Candidate (c), Circuit (q), Station (s), Rater (r), and Item (i). According to Brennan's control file, the 'effects' have to be specified as follows (leaving out sample sizes):
 
