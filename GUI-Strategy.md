@@ -1,5 +1,3 @@
-## GUI Strategy
-
 In javafx there are basically two ways of designing a graphics user interface:
 
 1.  Static, with a Controller, and an fxml resource file, to be loaded programmatically,
