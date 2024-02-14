@@ -12,6 +12,7 @@
 * [Generalizability Analysis I: Facets & Variance](https://youtu.be/484voXQTPiA)
 * [Generalizability Analysis II: Systematic Bias](https://youtu.be/jeQbaMsMfio)
 * [Generalizability Analysis III: Missing Data, and Replications](https://youtu.be/G0lkY80kxRA)
+* [Installing G-String in MacOS](https://youtu.be/QiUdH_7ECTY)
   
 **For G_String_M users*** 
 * <a href="https://github.com/Papa-26/GS_LV/wiki/Using G_String_M">Using G_String_M</a>
